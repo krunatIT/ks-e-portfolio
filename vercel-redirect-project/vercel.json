@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://script.google.com/macros/s/AKfycbwr-fR5rZC3TYiGbyc-64jqk--vVeieqDjXDV1DqIgzvRWPA_sVCXnIkrGEZLwTEo2u/exec",
+      "statusCode": 302
+    }
+  ]
+}
